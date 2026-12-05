@@ -1,0 +1,20 @@
+{
+  "name": "netconf_console2",
+  "package": "netconf-console2",
+  "version": "1.0.0",
+  "title": "مكتبة netconf_console2 — مكتبة netconf_console للغة APL للغة APL",
+  "description": "مكتبة netconf_console للغة APL. كلمات عربية للغة APL تلف حزمة netconf_console.",
+  "entry": "netconf_console2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "netconf-console2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "netconf_console2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-netconf_console2"
+}
